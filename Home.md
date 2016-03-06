@@ -1,3 +1,3 @@
 Welcome to the bloom-db wiki!
 
-[bloom]
+* [[bloom filter]]
